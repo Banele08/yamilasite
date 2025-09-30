@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Yamila Technologies Design System - Professional tech company with pink accent */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 26% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+
+    /* Pink brand colors from Yamila Technologies */
+    --primary: 328 85% 70%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 328 85% 75%;
+    --primary-dark: 328 85% 60%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 220 26% 14%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 220 13% 50%;
+
+    --accent: 220 14% 96%;
+    --accent-foreground: 220 26% 14%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 328 85% 70%;
+
+    --radius: 0.75rem;
+
+    /* Tech industry specific colors */
+    --tech-dark: 220 26% 14%;
+    --tech-gray: 220 13% 50%;
+    --tech-light: 220 14% 96%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-dark)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--tech-light)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--muted)) 100%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 6px -1px hsl(var(--tech-dark) / 0.1), 0 2px 4px -1px hsl(var(--tech-dark) / 0.06);
+    --shadow-hero: 0 20px 25px -5px hsl(var(--tech-dark) / 0.1), 0 10px 10px -5px hsl(var(--tech-dark) / 0.04);
+
+    /* Sidebar colors */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 26% 14%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 22% 16%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 22% 16%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 328 85% 70%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 328 85% 75%;
+    --primary-dark: 328 85% 60%;
+
+    --secondary: 220 22% 20%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 220 22% 20%;
+    --muted-foreground: 220 13% 65%;
+
+    --accent: 220 22% 20%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 22% 20%;
+    --input: 220 22% 20%;
+    --ring: 328 85% 70%;
+
+    --tech-dark: 0 0% 98%;
+    --tech-gray: 220 13% 65%;
+    --tech-light: 220 22% 20%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--tech-light)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--muted)) 100%);
+
+    --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -1px hsl(0 0% 0% / 0.2);
+    --shadow-hero: 0 20px 25px -5px hsl(0 0% 0% / 0.3), 0 10px 10px -5px hsl(0 0% 0% / 0.2);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  .tech-gradient {
+    background: var(--gradient-primary);
+  }
+
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+
+  .tech-shadow {
+    box-shadow: var(--shadow-card);
+  }
+
+  .hero-shadow {
+    box-shadow: var(--shadow-hero);
+  }
+}
